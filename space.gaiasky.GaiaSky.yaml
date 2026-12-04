@@ -39,5 +39,5 @@ modules:
       - install -D space.gaiasky.GaiaSky.metainfo.xml /app/share/metainfo/${FLATPAK_ID}.metainfo.xml
     sources:
       - type: archive
-        url: https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky-4.0.0.9d427e60d.tar.gz
-        sha256: a319a738c450d6ef0d8d6ccb7ac6bd90d2b50c6c5ce20fb7ee827959447d060f
+        url: https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.1.54364543a/gaiasky-4.0.1.54364543a.tar.gz
+        sha256: 858a26219677da388d76a199ef5949d44ee673027af27e208ff024316b41dea7
